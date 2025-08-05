@@ -3,6 +3,8 @@
 
 Welcome to the **Career Path Finder**, a Gradio-based AI chatbot that provides personalized career suggestions based on your **interests**, **skills**, and **favorite school subject**.
 
+Here is the live link: https://64c0226e603091cebe.gradio.live
+
 ## 🚀 Features
 
 - 🔍 Keyword-based matching to identify relevant career categories
